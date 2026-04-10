@@ -1,0 +1,25 @@
+{
+  "name": "nodejs-crash-2026",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Musediq Fadilulahi Opeyemi",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --env-file=.env app.js"
+  },
+  "keywords": [],
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.4.1",
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^7.1.1",
+    "mongoose": "^9.4.1"
+  }
+}
